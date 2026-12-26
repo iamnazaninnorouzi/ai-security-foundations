@@ -1,2 +1,8 @@
-# ai-security-foundations
-Python foundations for human-centered AI security: loops, lists, and scam-message detection.
+AI Security Foundations
+I am Nazanin Norouzi, an M.S student in cybersecurity at southern Illinois University Carbondale.
+My research direction is human-centered AI security: deception, fraud, and how people are manipulated online.
+
+This repository documents my daily Python foundations, built one proven block at a time.
+
+- day2.py - variables, conditions, functions, scam-message checks
+- day3.py - for/while loops, lists, continuing suspicious messages
