@@ -1,0 +1,7 @@
+id,narrative,tactics,tactic_count
+1,He said I must act NOW and not tell my bank.,urgency;secrecy;authority,3
+2,She promised guaranteed returns if I send crypto today.,urgency;guaranteed_return,2
+3,The officer said my account will be frozen unless I pay.,urgency;authority,2
+4,We talked for weeks. He said keep this between us.,secrecy;trust_building,2
+5,I bought groceries and paid my normal bill.,,0
+6,URGENT: verify your password or lose access.,urgency;credential_theft,2
