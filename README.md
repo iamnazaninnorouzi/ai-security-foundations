@@ -1,5 +1,5 @@
-AI Security Foundations
-I am Nazanin Norouzi, an M.S student in cybersecurity at southern Illinois University Carbondale.
+#AI Security Foundations
+I am Nazanin Norouzi, an M.S student in cybersecurity at Southern Illinois University Carbondale.
 My research direction is human-centered AI security: deception, fraud, and how people are manipulated online.
 
 This repository documents my daily Python, data analysis, and human-centered AI security research, built one proven block at a time.
