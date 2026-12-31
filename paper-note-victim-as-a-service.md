@@ -51,7 +51,18 @@ My project collects data through real victim narratives, not simulated LLM victi
 | Variable | What It Means | How I Could Measure It |
 |---|---|---|
 | Persona age | Age presented by the simulated victim | compare contact, grooming time, and cash-out timing across age groups |
-| Persona gender | Gender presented by the simulated victim | compare response rate, tactics, and investmrnt timing |
+| Persona gender | Gender presented by the simulated victim | compare response rate, tactics, and investment timing |
 | Persona occupation | Job presented by the simulated victim | compare scammer effort and requested payment amount |
 | Persona status | Single, married, or widowed | compare romantic grooming and trust-building time |
 | Persona nationality | Nationality presented by the simulated victim | compare language, cultural references, and tactic choice |
+
+### Claims vs. Evidence
+| Claim | Evidence | What is still missing |
+|---|---|---|
+| stable identity, plausible life constraints, and exploitable motivations make a persona believable | Static identity/background fields are combined with dynamic behavioral rules | No comparison showing these personas engage scammers longer than simpler personas |
+| Static facts plus dynamic behavior preserve continuity while allowing flexible conversaion | Fixed biography is separated from conditional policies for emotions, style, interests, and disclosure | No error rate for contradictions or persona drift is reported here |
+| The system uses diverse synthetic victims | 37 personas were serialized into structured system prompts | This section does not show how representative those 37 personas are of real victims |
+
+What this section does not show: It describes the persona design but does not yet prove that richer personas cause longer or more successful scammer engagement.
+Question for my January data: Which victim characteristics and life constraints appear in real fruad narratives before trust_building escalates toward payment?
+
