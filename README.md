@@ -9,3 +9,4 @@ This repository documents my daily Python, data analysis, and human-centered AI 
 - day4.py  - dictionary, scoreboard, suspicious-message rate
 - day5.py - string normalization, deception-tactics detector, codebook, paper note, research identity v2
 - day6.py - CSV dataset, tactic frequency and co-occurrence, CFPB sampling protocol, paper-note addendum
+- day7 - pandas filtering, tactic_frequency chart, codebook v1, claims-vs-evidence paper note
