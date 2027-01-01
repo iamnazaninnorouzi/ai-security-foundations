@@ -1,0 +1,3 @@
+id,year,narrative,urgency,secrecy,authority,guaranteed_return,trust_building,credential_theft,payment_channel,impersonated_actor,coder_note
+9001,2024,"Practice narrative: caller claimed to be from the bank and demanded immediate payment.",1,0,1,0,0,0,bank_transfer,bank,practice
+9002,2025,"Practice narrative: online contact built trust and promised guaranteed crypto returns.",0,0,0,1,1,0,crypto,unknown,practice

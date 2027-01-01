@@ -1,0 +1,6 @@
+,secrecy;trust_building,urgency;authority,urgency;credential_theft,urgency;guaranteed_return,urgency;secrecy;authority
+secrecy;trust_building,1,0,0,0,0
+urgency;authority,0,1,0,0,0
+urgency;credential_theft,0,0,1,0,0
+urgency;guaranteed_return,0,0,0,1,0
+urgency;secrecy;authority,0,0,0,0,1
